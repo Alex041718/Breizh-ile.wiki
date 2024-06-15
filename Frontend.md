@@ -131,6 +131,8 @@ Une fois l'opération effectuée, il va maintenant falloir faire le responsive d
 
 Par convention il existe 5 tailles de responsive : 
 
+Breakpoint prefix | Minimum width | CSS
+-- | -- | --
 sm | 640px | @media (min-width: 640px) { ... }
 md | 768px | @media (min-width: 768px) { ... }
 lg | 1024px | @media (min-width: 1024px) { ... }
