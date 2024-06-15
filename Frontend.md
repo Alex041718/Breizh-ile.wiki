@@ -66,7 +66,7 @@ Pour agencer correctement votre page, vous devez penser avec des "blocs". Par ex
 
 ![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/b1ae5f94-de00-4a1e-8fde-41c99cf959f0)
 
-À première vue, ce bloc peut sembler complexe à réaliser, et plus particulièrement à rendre responsive. Mais en réalité, ce n'est pas si difficile si vous le pensez en flexbox.
+À première vue, ce bloc peut sembler complexe à réaliser, et plus particulièrement à rendre responsive. Mais en réalité, ce n'est pas si difficile si vous le pensez en flexbox et en grid.
 
 ![Nouveau projet](https://github.com/Alex041718/Breizh-ile/assets/128818754/903d43a6-b4f0-48be-85f8-1ca1377dccc4)
 
