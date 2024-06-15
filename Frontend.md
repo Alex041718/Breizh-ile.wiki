@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [La flexbox](#la-flexbox)
-- [Construction d'une page](#construction)
+- [Construction d'une page](#construction-dune-page)
 - [Responsive](#responsive)
 - [Débuggage](#debuggage)
 
@@ -117,7 +117,7 @@ Il vous faudra ensuite répéter l'opération pour chacun des sous-blocs :
 
 ![Nouveau projet](https://github.com/Alex041718/Breizh-ile/assets/128818754/25f08602-b874-43f3-b2d3-819826d2f6f3)
 
-#Responsive
+# Responsive
 
 Une fois l'opération effectuée, il va maintenant falloir faire le responsive de la page, si vous avez correctement respecté les étapes précédentes, le responsive devrait être fait en seulement quelques lignes de codes.
 
@@ -165,7 +165,7 @@ Pour reprendre l'exemple de la maquette, au format responsive cela ressemblerait
 
 On remarque que le texte du deuxième bloc est désormais au dessus. Tout simplement car dans le responsive, on priorisera l'affichage des éléments importants aux éléments décoratif. 
 
-#Débuggage
+# Débuggage
 
 Pour le débuggage, je vous invite à utiliser au maximum le DevTool de votre navigateur et à regarder en cliquant sur les éléments de droite la taille de vos éléments, et essayer de modifier, en ajoutant du css dans le champs element.style : 
 
