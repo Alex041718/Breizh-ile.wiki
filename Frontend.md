@@ -5,6 +5,8 @@
 - [Introduction](#introduction)
 - [La flexbox](#la-flexbox)
 - [Construction d'une page](#construction)
+- [Responsive](#responsive)
+- [Débuggage](#debuggage)
 
 # Introduction
 Pour la création d'une page web, il est important de bien savoir construire sa page en amont, afin de faciliter le plus possible le responsive par la suite. Pour ce faire, l'utilisation du plus possible de flexbox en css est impérative. Le tout couplé avec un bon code HTML, votre responsive vous prendra beaucoup moins de temps à concevoir.
@@ -77,3 +79,63 @@ Comme vous pouvez le voir, on retrouve 3 blocs, la structure HTML se fera donc c
     <div class="container__right"></div>
 </div>
 ```
+
+Pour le css, les trois élements doivent prendre chacun 33%, dans ce cas il y a deux possibilité : 
+- premièrement, l'utilisation du `flex: 1;` sur chacun des blocs, qui donnera l'ordre aux enfants de prendre chacun une part égal du parent.
+- ou deuxièmement, l'utilisation du `width: 33%` sur les trois blocs, qui leurs fera prendre chacun 33% de leur parent.
+
+ ```css
+
+.container {
+    padding: 100px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+.container > * {
+    flex: 1;
+    height: 100%;
+}
+
+.container__left {
+    background-color: red;
+}
+
+.container__center {
+    background-color: blue;
+}
+
+.container__right {
+    background-color: green;
+}
+
+```
+
+L'utilisation de la propriété `box-sizing: border-box;` permet d'inclure le padding dans la taille finale et ainsi d'éviter un débordement. Garder simplement en tête que si vous avez un débordement en utilisant un padding, cette propriété pourrait résoudre le problème.
+
+Voilà le résultat : 
+
+![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/737b5415-9b0d-4a40-80f5-76aef18ead38)
+
+
+Il vous faudra ensuite répéter l'opération pour chacun des sous-blocs : 
+
+![image (1)](https://github.com/Alex041718/Breizh-ile/assets/128818754/a1cdfc04-d693-4939-b5c2-bb6d4129dae8)
+
+#Responsive
+
+Une fois l'opération effectuée, il va maintenant falloir faire le responsive de la page, si vous avez correctement respecter les étapes précédentes, le responsive devrait être fait en seulement quelques lignes de codes.
+
+Par convention il existe 5 tailles de responsive : 
+
+sm | 640px | @media (min-width: 640px) { ... }
+md | 768px | @media (min-width: 768px) { ... }
+lg | 1024px | @media (min-width: 1024px) { ... }
+xl | 1280px | @media (min-width: 1280px) { ... }
+2xl | 1536px | @media (min-width: 1536px) { ... }
+
+
+En fonction du rendu de votre code, redimensionnez la page et regardez à partir de quand 
