@@ -22,12 +22,19 @@ Pour illustrer les différentes propriétés nous allons nous baser sur cette im
 
 Voici maintenant les propriétés liées à la flexbox que nous allons le plus souvent utiliser : 
 
+## flex-direction: [row, column]
+(exemple avec column)
+
+![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/ca82c587-14ed-43e5-a473-a9fcfbaab498)
+
+Cette propriété échange, comme son nom l'indique, la direction d'alignement des éléments.
+
 ## align-items: [start, center, end]
 (exemple avec center)
 
 ![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/d7001c49-fd1c-4993-bcdf-753c4b4ce0bb)
 
-La propriété a pour effet d'aligner verticalement nos éléments au centre.
+La propriété a pour effet d'aligner verticalement nos éléments au centre. (A noté que les éléments s'aligneront horizontalement si la direction est en colonne)
 
 ## justify-content: [start, center, end, space-between, space-around, space-evenly]
 (exemple avec space-between)
@@ -40,4 +47,6 @@ Ici les éléments s'espacent le plus possible
 (exemple avec 25px)
 
 ![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/2599fc6b-f8f4-4117-bf04-0bbbc74eca57)
+
+Comme on peut le voir les éléments s'espacent tous de 25px.
 
