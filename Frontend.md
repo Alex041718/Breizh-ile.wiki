@@ -70,4 +70,8 @@ A première vu, ce bloc peu sembler complexe à réaliser, et plus particulière
 
 Comme vous pouvez le voir, on retrouve 3 blocs, la structure HTML se fera donc comme ceci : 
 
-
+`<div class="container">`
+    `<div class="container__left"></div>`
+    `<div class="container__center"></div>`
+    `<div class="container__right"></div>`
+`</div>`
