@@ -22,13 +22,13 @@ Pour illustrer les différentes propriétés nous allons nous baser sur cette im
 
 Voici maintenant les propriétés liées à la flexbox que nous allons le plus souvent utiliser : 
 
-- align-items: [start, center, end] - exemple avec center
+## align-items: [start, center, end] - exemple avec center
 
 ![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/d7001c49-fd1c-4993-bcdf-753c4b4ce0bb)
 
 La propriété a pour effet d'aligner verticalement nos éléments au centre.
 
-- justify-content: [start, center, end, space-between, space-around, space-evenly] - exemple avec space-between
+## justify-content: [start, center, end, space-between, space-around, space-evenly] - exemple avec space-between
 
 ![image](https://github.com/Alex041718/Breizh-ile/assets/128818754/4fdfa131-b948-4379-a0ca-63fd85d6e3ba)
 
