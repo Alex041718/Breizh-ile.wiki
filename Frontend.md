@@ -124,7 +124,7 @@ Une fois l'opération effectuée, il va maintenant falloir faire le responsive d
 Par convention, il existe 5 tailles de responsive : 
 
 Taille maximum | CSS
--- | -- | --
+-- | --
 640px | @media (max-width: 640px) { ... }
 768px | @media (max-width: 768px) { ... }
 1024px | @media (max-width: 1024px) { ... }
